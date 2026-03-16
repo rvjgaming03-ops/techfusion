@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - TechFusion</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Sticky Navigation Bar -->
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo">Tech<span>Fusion</span></a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="products.html">Categories</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            
+            <div class="nav-icons">
+                <a href="#" title="Search">🔍</a>
+                <a href="login.html" title="Account">👤</a>
+                <a href="cart.html" class="cart-icon" title="Cart">
+                    🛒
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div class="products-page">
+            <!-- Filter Sidebar -->
+            <aside class="filter-sidebar">
+                <div class="search-bar" style="flex-direction: column;">
+                    <input type="text" class="search-input" placeholder="Search products..." id="product-search">
+                    <button class="search-btn" onclick="filterProducts()">Search</button>
+                </div>
+                
+                <div class="filter-section">
+                    <h3>Categories</h3>
+                    <label class="filter-option">
+                        <input type="checkbox" value="laptops" onchange="filterProducts()"> Laptops
+                    </label>
+                    <label class="filter-option">
+                        <input type="checkbox" value="smartphones" onchange="filterProducts()"> Smartphones
+                    </label>
+                    <label class="filter-option">
+                        <input type="checkbox" value="headphones" onchange="filterProducts()"> Headphones
+                    </label>
+                    <label class="filter-option">
+                        <input type="checkbox" value="gaming" onchange="filterProducts()"> Gaming Accessories
+                    </label>
+                    <label class="filter-option">
+                        <input type="checkbox" value="smart-devices" onchange="filterProducts()"> Smart Devices
+                    </label>
+                </div>
+                
+                <div class="filter-section">
+                    <h3>Brands</h3>
+                    <label class="filter-option">
+                        <input type="checkbox" value="apple" onchange="filterProducts()"> Apple
+                    </label>
+                    <label class="filter-option">
+                        <input type="checkbox" value="samsung" onchange="filterProducts()"> Samsung
+                    </label>
+                    <label class="filter-option">
+                        <input type="checkbox" value="sony" onchange="filterProducts()"> Sony
+                    </label>
+                    <label class="filter-option">
+                        <input type="checkbox" value="dell" onchange="filterProducts()"> Dell
+                    </label>
+                    <label class="filter-option">
+                        <input type="checkbox" value="logitech" onchange="filterProducts()"> Logitech
+                    </label>
+                </div>
+                
+                <div class="filter-section">
+                    <h3>Price Range</h3>
+                    <label class="filter-option">
+                        <input type="radio" name="price" value="all" checked onchange="filterProducts()"> All Prices
+                    </label>
+                    <label class="filter-option">
+                        <input type="radio" name="price" value="0-100" onchange="filterProducts()"> Under $100
+                    </label>
+                    <label class="filter-option">
+                        <input type="radio" name="price" value="100-500" onchange="filterProducts()"> $100 - $500
+                    </label>
+                    <label class="filter-option">
+                        <input type="radio" name="price" value="500-1000" onchange="filterProducts()"> $500 - $1000
+                    </label>
+                    <label class="filter-option">
+                        <input type="radio" name="price" value="1000+" onchange="filterProducts()"> Over $1000
+                    </label>
+                </div>
+            </aside>
+            
+            <!-- Products Grid -->
+            <section class="products-section">
+                <div class="search-bar">
+                    <input type="text" class="search-input" placeholder="What are you looking for?" id="main-search">
+                    <button class="search-btn" onclick="filterProducts()">Search</button>
+                </div>
+                
+                <div class="product-grid" id="products-grid">
+                    <!-- Products will be dynamically loaded here -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About TechFusion</h3>
+                    <p>Your trusted destination for premium technology products. We bring innovation to your doorstep with quality guaranteed.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon" title="Facebook">📘</a>
+                        <a href="#" class="social-icon" title="Twitter">🐦</a>
+                        <a href="#" class="social-icon" title="Instagram">📷</a>
+                        <a href="#" class="social-icon" title="LinkedIn">💼</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="cart.html">Shopping Cart</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>📍 123 Tech Street, Digital City</li>
+                        <li>📞 (555) 123-4567</li>
+                        <li>✉️ support@techfusion.com</li>
+                        <li>⏰ Mon-Fri: 9AM - 6PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 TechFusion. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
